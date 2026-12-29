@@ -1,0 +1,9 @@
+node_modules/
+android/.gradle/
+android/local.properties
+android/build/
+android/app/build/
+android/capacitor-cordova-android-plugins/build/
+android/.idea/
+public/native-config.json
+android/app/src/main/assets/public/native-config.json

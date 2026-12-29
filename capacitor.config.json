@@ -1,0 +1,8 @@
+{
+  "appId": "com.quakely.app",
+  "appName": "QUAKELY",
+  "webDir": "public",
+  "server": {
+    "androidScheme": "https"
+  }
+}
